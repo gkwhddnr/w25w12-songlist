@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: "https:w25w11-mongodb-backend.onrender.com/api/songs",   // 백엔드 이용
+  baseURL: 'https://w25w11-mongodb-backend.onrender.com/api/songs',   // 백엔드 이용
 })
 
 export const getSongList = async () => {
